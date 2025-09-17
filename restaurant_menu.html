@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Magic Bites Restaurant</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #fefcf7;
+      color: #333;
+    }
+    header {
+      text-align: center;
+      background-color: #ffe4b5;
+      padding: 20px;
+    }
+    header img {
+      max-width: 200px;
+      border-radius: 10px;
+    }
+    nav {
+      margin-top: 15px;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      color: #333;
+    }
+    main {
+      padding: 20px;
+    }
+    section {
+      margin-bottom: 40px;
+    }
+    article {
+      border: 1px solid #ddd;
+      padding: 15px;
+      margin: 15px 0;
+      border-radius: 10px;
+      background-color: #fff;
+    }
+    article img {
+      max-width: 150px;
+      float: left;
+      margin-right: 15px;
+      border-radius: 10px;
+    }
+    h2 {
+      color: #8b0000;
+    }
+    form label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    footer {
+      background-color: #ffe4b5;
+      text-align: center;
+      padding: 15px;
+      font-style: italic;
+    }
+    input[type="submit"] {
+      margin-top: 15px;
+      background-color: #8b0000;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    input[type="submit"]:hover {
+      background-color: #a52a2a;
+    }
+    .clear {
+      clear: both;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img id="header-img" src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Restaurant_icon.svg/512px-Restaurant_icon.svg.png" alt="Restaurant Logo">
+    <h1>Magic Bites Restaurant</h1>
+    <nav>
+      <a href="#menu">Menu</a>
+      <a href="#order-form">Place Your Order</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Menu Section -->
+    <section id="menu">
+      <h2>Menu</h2>
+
+      <article>
+        <img src="https://www.themealdb.com/images/media/meals/ustsqw1468250014.jpg" alt="Burger">
+        <h3>Classic Burger</h3>
+        <p>Juicy beef patty topped with lettuce, tomato, and cheese. Served with fries. <i>$10.99</i></p>
+        <div class="clear"></div>
+      </article>
+
+      <article>
+        <img src="https://www.themealdb.com/images/media/meals/wvqpwt1468339226.jpg" alt="Pasta">
+        <h3>Creamy Alfredo Pasta</h3>
+        <p>Rich and creamy pasta tossed with parmesan and grilled chicken. <i>$12.50</i></p>
+        <div class="clear"></div>
+      </article>
+
+      <article>
+        <img src="https://www.themealdb.com/images/media/meals/rrqcyy1511205562.jpg" alt="Salad">
+        <h3>Garden Fresh Salad</h3>
+        <p>A colorful mix of fresh vegetables served with house dressing. <i>$8.25</i></p>
+        <div class="clear"></div>
+      </article>
+    </section>
+
+    <!-- Order Form Section -->
+    <section id="order-form">
+      <h2>Place Your Order</h2>
+      <form>
+        <!-- Number inputs -->
+        <label for="burger">Classic Burger:</label>
+        <input type="number" id="burger" name="burger" min="0" value="0">
+
+        <label for="pasta">Creamy Alfredo Pasta:</label>
+        <input type="number" id="pasta" name="pasta" min="0" value="0">
+
+        <label for="salad">Garden Fresh Salad:</label>
+        <input type="number" id="salad" name="salad" min="0" value="0">
+
+        <!-- Sides and add-ons -->
+        <p><strong>Sides:</strong></p>
+        <label><input type="checkbox" name="sides" value="fries"> Extra Fries</label>
+        <label><input type="checkbox" name="sides" value="breadsticks"> Garlic Breadsticks</label>
+        <label><input type="checkbox" name="sides" value="soup"> Soup of the Day</label>
+
+        <!-- Drink options -->
+        <p><strong>Choose a Drink:</strong></p>
+        <label><input type="radio" name="drink" value="cola"> Cola</label>
+        <label><input type="radio" name="drink" value="lemonade"> Lemonade</label>
+        <label><input type="radio" name="drink" value="water"> Water</label>
+
+        <!-- Special requests -->
+        <label for="requests">Special Requests:</label>
+        <textarea id="requests" name="requests" rows="4" cols="30" placeholder="Write any special requests here..."></textarea>
+
+        <!-- Submit button -->
+        <input type="submit" value="Go To Checkout">
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with love by <strong>YourCodédexUsername</strong></p>
+  </footer>
+</body>
+</html>
